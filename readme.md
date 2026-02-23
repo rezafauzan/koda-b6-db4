@@ -26,5 +26,13 @@ users {
         TIMESTAMP updated_at
     }
 
+    verifications{
+        INT id 
+        BOOLEAN status 
+        TIMESTAMP created_at 
+        TIMESTAMP updated_at 
+    }
+
     users only one to only one roles : has
+    users only one to only one verifications : has
 ```
